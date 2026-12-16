@@ -1,0 +1,20 @@
+{"code":"dsa","name":"Data Structures and Algorithms (DSA)","questions":[
+{"difficulty":"easy","topic":"Arrays and lists","text":"What is the difference between an array and a linked list?",
+ "model_answer":"An array stores elements in contiguous memory with O(1) index access but costly insertion and deletion. A linked list stores nodes connected by pointers, so insertion and deletion are easy but access is sequential.",
+ "concepts":[["Array: contiguous, indexed",["contiguous","index","random access","o 1","constant"]],["Linked list: nodes and pointers",["node","pointer","reference","next"]],["Insertion/deletion trade-off",["insertion","deletion","dynamic","shift","size"]]]},
+{"difficulty":"easy","topic":"Stacks and queues","text":"What is a stack and where is it used?",
+ "model_answer":"A stack is a LIFO (last in, first out) structure with push and pop operations on the top. It is used for undo, recursion, function calls, expression evaluation and bracket matching.",
+ "concepts":[["LIFO",["lifo","last in first out","last in"]],["Push / pop",["push","pop","top"]],["Applications",["undo","recursion","function call","expression","parentheses","brackets","backtrack","browser"]]]},
+{"difficulty":"medium","topic":"Searching","text":"How does binary search work, and what is its time complexity?",
+ "model_answer":"Binary search works on a sorted array. It compares the target with the middle element and discards half of the range each step, giving O(log n) time.",
+ "concepts":[["Needs sorted data",["sorted","sort"]],["Halves the range using the middle",["middle","mid","half","divide"]],["O(log n)",["log n","logn","logarithmic"]]]},
+{"difficulty":"medium","topic":"Graphs","text":"Compare BFS and DFS.",
+ "model_answer":"BFS explores level by level using a queue and finds shortest paths in unweighted graphs. DFS goes deep first using a stack or recursion. Both run in O(V+E).",
+ "concepts":[["BFS: queue, level order",["queue","level","breadth"]],["DFS: stack / recursion",["stack","recursion","depth","backtrack"]],["Complexity / use",["v e","vertices","edges","shortest path","o v"]]]},
+{"difficulty":"hard","topic":"Dynamic programming","text":"Explain dynamic programming with an example.",
+ "model_answer":"Dynamic programming solves problems with overlapping subproblems and optimal substructure by storing sub-results (memoization or tabulation) so they are computed once. Example: Fibonacci, knapsack or longest common subsequence.",
+ "concepts":[["Overlapping subproblems",["overlapping","subproblem","sub problem","repeated"]],["Optimal substructure",["optimal substructure","substructure","optimal"]],["Memoization / tabulation",["memoization","memoisation","tabulation","cache","table","store"]],["Example",["fibonacci","knapsack","lcs","longest common","coin change"]]]},
+{"difficulty":"hard","topic":"Hashing","text":"How does a hash table work and how are collisions handled?",
+ "model_answer":"A hash function maps a key to an index in an array, giving average O(1) lookup. Collisions happen when two keys map to the same index and are handled by chaining or open addressing (probing). Resizing keeps the load factor low.",
+ "concepts":[["Hash function maps key to index",["hash function","hash","key","index"],2],["Collision",["collision"]],["Chaining / open addressing",["chaining","linked list","open addressing","probing","rehash"]],["Load factor / O(1)",["load factor","resize","o 1","constant","average"]]]}
+]}

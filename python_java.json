@@ -1,0 +1,20 @@
+{"code":"python_java","name":"Python and Java","questions":[
+{"difficulty":"easy","topic":"Python basics","text":"What is the difference between a list and a tuple in Python?",
+ "model_answer":"Lists are mutable and written with square brackets; tuples are immutable and written with parentheses. Tuples are slightly faster, use less memory and can be dictionary keys because they are hashable.",
+ "concepts":[["Mutable vs immutable",["mutable","immutable","change","modify"]],["Syntax",["square bracket","round bracket","parentheses","brackets"]],["Performance / usage",["faster","memory","hashable","dictionary key","fixed"]]]},
+{"difficulty":"easy","topic":"Java platform","text":"What are the JVM, JRE and JDK?",
+ "model_answer":"The JVM executes Java bytecode, making Java platform independent. The JRE is the JVM plus the standard libraries needed to run programs. The JDK is the JRE plus development tools such as the javac compiler.",
+ "concepts":[["JVM runs bytecode",["bytecode","byte code","platform independent","virtual machine"]],["JRE = runtime + libraries",["library","libraries","runtime environment"]],["JDK = development kit",["development kit","compiler","javac","develop"]]]},
+{"difficulty":"medium","topic":"Python functions","text":"What are decorators in Python and how do they work?",
+ "model_answer":"A decorator is a function that takes another function and returns a wrapped version, adding behaviour without modifying the original. It is applied with the @ syntax above the function, for example for logging, timing or authentication.",
+ "concepts":[["Function that wraps a function",["function","wrap","callable","returns"],2],["Adds behaviour without modifying",["without modifying","extend","add behavior","add behaviour","enhance","modify"]],["Syntax",["symbol","syntactic sugar","at sign","above the function","@"]],["Example use",["logging","timing","authentication","login","cache"]]]},
+{"difficulty":"medium","topic":"Java exceptions","text":"Explain exception handling in Java, including checked and unchecked exceptions.",
+ "model_answer":"Java uses try, catch and finally blocks. Checked exceptions such as IOException are verified at compile time and must be caught or declared with throws. Unchecked exceptions such as NullPointerException extend RuntimeException and occur at runtime.",
+ "concepts":[["try / catch / finally",["try","catch","finally"],2],["Checked exceptions",["checked","compile time","ioexception","throws","must handle"]],["Unchecked exceptions",["unchecked","runtime","nullpointer","runtimeexception","arithmetic"]]]},
+{"difficulty":"hard","topic":"Python concurrency","text":"What is the Python GIL and how does it affect multithreading?",
+ "model_answer":"The Global Interpreter Lock in CPython lets only one thread execute Python bytecode at a time. CPU-bound threads therefore do not run in parallel, though I/O-bound threads still benefit. Use multiprocessing or asyncio to work around it.",
+ "concepts":[["One thread at a time",["one thread","single thread","only one","lock","mutex"]],["CPython interpreter",["cpython","interpreter","bytecode"]],["CPU-bound vs I/O-bound",["cpu bound","i o","io bound","not parallel","true parallel"]],["Workarounds",["multiprocessing","multiple process","asyncio","c extension"]]]},
+{"difficulty":"hard","topic":"Java memory","text":"How does garbage collection work in Java?",
+ "model_answer":"The JVM automatically frees heap memory used by unreachable objects. The heap is split into young and old generations; algorithms such as mark-and-sweep find live objects and reclaim the rest. Developers cannot force collection; System.gc() is only a hint.",
+ "concepts":[["Frees unreachable objects",["unreachable","no reference","not referenced","unused","reference"]],["Heap generations",["young","old","eden","generation","heap","survivor"]],["Mark and sweep",["mark","sweep","compact","copy","algorithm"]],["Automatic, JVM decides",["system gc","finalize","automatic","jvm decides","hint"]]]}
+]}

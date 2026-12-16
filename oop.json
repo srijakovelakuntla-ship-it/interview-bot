@@ -1,0 +1,20 @@
+{"code":"oop","name":"Object-Oriented Programming (OOP)","questions":[
+{"difficulty":"easy","topic":"Classes and objects","text":"What are classes and objects?",
+ "model_answer":"A class is a blueprint or template that defines attributes and methods. An object is an instance of a class with its own data.",
+ "concepts":[["Class is a blueprint",["blueprint","template","definition","prototype"]],["Object is an instance",["instance","instantiate","created from"]],["Attributes and methods",["attribute","method","property","behavior","behaviour","field","data member"]]]},
+{"difficulty":"easy","topic":"Encapsulation","text":"What is encapsulation?",
+ "model_answer":"Encapsulation bundles data and the methods that operate on it into one unit and hides internal details using access modifiers such as private, exposing them through getters and setters.",
+ "concepts":[["Bundles data and methods",["bundle","bundling","wrap","combine","together","single unit","one unit"]],["Data hiding",["hide","hiding","private","access modifier","restrict","protect"]],["Getters and setters",["getter","setter","public method","accessor"]]]},
+{"difficulty":"medium","topic":"Four pillars","text":"What are the four pillars of OOP?",
+ "model_answer":"Encapsulation, abstraction, inheritance and polymorphism.",
+ "concepts":[["Encapsulation",["encapsulation"]],["Abstraction",["abstraction"]],["Inheritance",["inheritance"]],["Polymorphism",["polymorphism"]]]},
+{"difficulty":"medium","topic":"Polymorphism","text":"What is the difference between method overloading and method overriding?",
+ "model_answer":"Overloading uses the same method name with different parameters in the same class and is resolved at compile time. Overriding redefines a parent class method in a subclass and is resolved at runtime.",
+ "concepts":[["Overloading: different parameters",["different parameter","parameter","signature","same class","argument"]],["Overriding: subclass redefines",["subclass","child class","derived","parent","superclass","redefine"]],["Compile-time vs runtime binding",["compile time","runtime","run time","static","dynamic"],2]]},
+{"difficulty":"hard","topic":"Abstraction","text":"Compare an abstract class with an interface. When would you use each?",
+ "model_answer":"An abstract class can hold state, constructors and concrete methods, and models an is-a relationship with shared base behaviour. An interface is a contract of methods a class promises to implement, and a class can implement many interfaces, giving multiple inheritance of type.",
+ "concepts":[["Abstract class: state / partial implementation",["abstract method","partial","constructor","state","concrete method","fields"]],["Interface is a contract",["contract","interface","implement","only declaration"]],["Multiple inheritance",["multiple inheritance","multiple interface","implement many","multiple"]],["When to use which",["is a","capability","can do","common base","relationship"]]]},
+{"difficulty":"hard","topic":"Design principles","text":"Explain the SOLID principles.",
+ "model_answer":"Single Responsibility, Open/Closed (open for extension, closed for modification), Liskov Substitution, Interface Segregation and Dependency Inversion.",
+ "concepts":[["Single Responsibility",["single responsibility"]],["Open/Closed",["open closed","open for extension","closed for modification"]],["Liskov Substitution",["liskov","substitution","substitute","substitutable"]],["Interface Segregation",["interface segregation","segregation"]],["Dependency Inversion",["dependency inversion","inversion","depend on abstraction"]]]}
+]}

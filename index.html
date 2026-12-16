@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#3b3ff0">
+  <title>Mock Interview Bot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="top">
+        <div class="brand"><span class="logo" aria-hidden="true">?</span><h1>Mock Interview</h1></div>
+        <button id="restart" class="link" type="button" hidden>New interview</button>
+      </div>
+      <div class="status" id="status" hidden>
+        <span id="subject-label"></span>
+        <span id="progress-label"></span>
+        <span class="score" id="score-pill">Score <b id="score">0</b>/<span id="max">0</span></span>
+      </div>
+      <div class="segments" id="segments" aria-hidden="true" hidden></div>
+    </header>
+
+    <main id="chat" aria-live="polite"><noscript>This app needs JavaScript enabled.</noscript></main>
+
+    <form id="composer" hidden>
+      <textarea id="answer" rows="2" placeholder="Type your answer in your own words..." aria-label="Your answer"></textarea>
+      <div class="actions">
+        <span class="hint" id="hint">Enter to send, Shift+Enter for a new line</span>
+        <button type="button" id="skip" class="ghost">Skip</button>
+        <button type="submit" id="send" class="primary">Send answer</button>
+      </div>
+    </form>
+  </div>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

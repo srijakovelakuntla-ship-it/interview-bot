@@ -1,0 +1,20 @@
+{"code":"cn","name":"Computer Networks (CN)","questions":[
+{"difficulty":"easy","topic":"Transport layer","text":"What is the difference between TCP and UDP?",
+ "model_answer":"TCP is connection-oriented and reliable: it uses a handshake, acknowledgements and retransmission. UDP is connectionless and faster with no delivery guarantee, used for streaming, DNS and gaming.",
+ "concepts":[["TCP is reliable / connection-oriented",["reliable","connection oriented","handshake","acknowledgement","acknowledgment","ack","retransmission"]],["UDP is connectionless / fast",["connectionless","fast","no guarantee","unreliable","lightweight","low latency"]],["Use cases",["streaming","video","dns","voip","gaming","file transfer","email","http"]]]},
+{"difficulty":"easy","topic":"IP addressing","text":"What is an IP address, and how do IPv4 and IPv6 differ?",
+ "model_answer":"An IP address uniquely identifies a device on a network. IPv4 uses 32-bit addresses; IPv6 uses 128-bit addresses, giving a far larger address space.",
+ "concepts":[["Identifies a device",["identify","unique","device","host","address of"]],["IPv4 is 32-bit",["32"]],["IPv6 is 128-bit",["128"]]]},
+{"difficulty":"medium","topic":"OSI model","text":"Explain the layers of the OSI model.",
+ "model_answer":"The OSI model has seven layers: Physical, Data Link, Network, Transport, Session, Presentation and Application.",
+ "concepts":[["Seven layers",["seven","7"]],["Lower layers",["physical","data link","datalink","network"],2],["Upper layers",["transport","session","presentation","application"],3]]},
+{"difficulty":"medium","topic":"DNS","text":"How does DNS resolve a domain name?",
+ "model_answer":"DNS translates a domain name into an IP address. A resolver queries root, TLD and authoritative name servers in a hierarchy, and results are cached according to their TTL.",
+ "concepts":[["Name to IP translation",["ip","translate","map","convert"]],["Server hierarchy",["root","tld","authoritative","recursive","resolver","name server"]],["Caching",["cache","caching","ttl"]]]},
+{"difficulty":"hard","topic":"Transport layer","text":"Explain the TCP three-way handshake and why it is needed.",
+ "model_answer":"The client sends SYN, the server replies with SYN-ACK, and the client sends ACK. This synchronises sequence numbers and establishes a reliable connection before data is sent.",
+ "concepts":[["Client sends SYN",["syn"]],["Server replies SYN-ACK",["syn ack","synack"]],["Client ACK / established",["established","final ack","ack"]],["Purpose",["sequence number","synchronize","synchronise","reliable","connection"]]]},
+{"difficulty":"hard","topic":"Congestion control","text":"How does TCP congestion control work?",
+ "model_answer":"TCP starts with slow start, growing the congestion window exponentially, then switches to congestion avoidance with additive increase. On packet loss or timeout it reduces the window (multiplicative decrease).",
+ "concepts":[["Slow start",["slow start"]],["Congestion avoidance / AIMD",["congestion avoidance","additive","aimd","linear","multiplicative"]],["Reaction to loss",["loss","timeout","duplicate ack","halve","reduce","cwnd","ssthresh"]]]}
+]}

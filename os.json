@@ -1,0 +1,20 @@
+{"code":"os","name":"Operating Systems (OS)","questions":[
+{"difficulty":"easy","topic":"Processes","text":"What is a process, and how is it different from a program?",
+ "model_answer":"A program is a passive set of instructions stored on disk. A process is a program in execution, with its own memory, state and a process control block.",
+ "concepts":[["Program is passive",["passive","disk","file","executable","stored"]],["Process is a program in execution",["execution","running","active","executing"]],["Process has resources/state",["memory","resource","pcb","address space","state","control block"]]]},
+{"difficulty":"easy","topic":"Deadlock","text":"What is a deadlock?",
+ "model_answer":"A deadlock is a situation where a set of processes are blocked forever because each holds a resource and waits for a resource held by another process in the set.",
+ "concepts":[["Processes wait on each other",["wait","waiting","circular","each other","blocked"]],["Resources are held",["resource","hold","lock"]],["No progress is possible",["forever","indefinitely","never","stuck","no progress","cannot proceed"]]]},
+{"difficulty":"medium","topic":"Deadlock","text":"What are the four necessary conditions for deadlock?",
+ "model_answer":"Mutual exclusion, hold and wait, no preemption, and circular wait must all hold at the same time.",
+ "concepts":[["Mutual exclusion",["mutual exclusion","mutex","exclusive"]],["Hold and wait",["hold and wait","hold wait","hold"]],["No preemption",["no preemption","non preemptive","cannot be taken","preempt"]],["Circular wait",["circular wait","circular","cycle"]]]},
+{"difficulty":"medium","topic":"Memory management","text":"Compare paging and segmentation.",
+ "model_answer":"Paging divides memory into fixed-size pages and frames and suffers internal fragmentation. Segmentation divides memory into variable-size logical units such as code or stack and suffers external fragmentation.",
+ "concepts":[["Paging uses fixed-size blocks",["fixed","equal size","page","frame"],2],["Segmentation uses variable logical units",["variable","logical","segment","module","function"],2],["Fragmentation types",["internal fragmentation","external fragmentation","fragmentation"]]]},
+{"difficulty":"hard","topic":"Memory management","text":"Explain virtual memory, page faults and page replacement.",
+ "model_answer":"Virtual memory gives each process the illusion of a large address space by keeping only needed pages in RAM and the rest on disk. Accessing a page not in RAM causes a page fault and the OS loads it, replacing another page using FIFO, LRU or optimal. Too many faults cause thrashing.",
+ "concepts":[["Larger than RAM / uses disk",["larger than","disk","swap","secondary","illusion","more than ram"]],["Page fault",["page fault","fault"]],["Replacement algorithms",["fifo","lru","optimal","least recently","replace"]],["Thrashing / demand paging",["thrashing","demand paging","working set"]]]},
+{"difficulty":"hard","topic":"CPU scheduling","text":"Compare Round Robin and Shortest Job First scheduling.",
+ "model_answer":"Round Robin gives each process a fixed time quantum and is preemptive, so it is fair with good response time. SJF runs the process with the shortest burst time first, minimising average waiting time but risking starvation of long jobs.",
+ "concepts":[["Round Robin time quantum",["time quantum","time slice","quantum","preemptive","circular queue"]],["SJF shortest burst",["shortest","burst time","smallest"]],["Fairness vs starvation",["starvation","fair","response time","waiting time","convoy"]]]}
+]}
